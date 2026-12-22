@@ -1,0 +1,12 @@
+/cmake-build-*/
+/build*/
+/.idea/
+/.openidea/
+/.vscode/
+/CMakeUserPresets.json
+/compile_commands.json
+*.so
+*.a
+*.o
+*.ppm
+*.log

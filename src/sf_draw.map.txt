@@ -1,0 +1,8 @@
+SF_DRAW_1 {
+    global:
+        sf_draw_get_api;
+        dfm_sf_launch;
+        dfm_sf_control;
+    local:
+        *;
+};
